@@ -1,6 +1,6 @@
 # Product Page UX Audit and Design Skills
 
-A collection of portable Agent Skills for auditing product pages and designing graphics, interfaces, websites, and motion. The original e-commerce product-page audit remains available alongside focused skills.
+A collection of portable Agent Skills for auditing product pages and designing graphics, logos, interfaces, websites, and motion. The original e-commerce product-page audit remains available alongside focused skills.
 
 ## Skill library
 
@@ -9,12 +9,15 @@ A collection of portable Agent Skills for auditing product pages and designing g
 | [Product Page UX Audit](.agents/skills/product-page-ux-audit/SKILL.md) | E-commerce product detail page reviews and prioritized fixes |
 | [Design Foundations](.agents/skills/design-foundations/SKILL.md) | Shared visual principles across disciplines |
 | [Graphic Design](.agents/skills/graphic-design/SKILL.md) | Posters, social graphics, ads, editorial layouts, and visual assets |
+| [Logo Design](.agents/skills/logo-design/SKILL.md) | Vector marks, wordmarks, lockups, monochrome variants, and Figma exports |
 | [UX/UI Design](.agents/skills/ux-ui-design/SKILL.md) | Usability, interaction flows, interface screens, and prototypes |
 | [Web Design](.agents/skills/web-design/SKILL.md) | Responsive websites, page structure, and web-specific review |
 | [Motion Design](.agents/skills/motion-design/SKILL.md) | Animation concepts, style choices, timing, and motion critique |
 | [Cinematic Web Interactions](.agents/skills/cinematic-web-interactions/SKILL.md) | Layered hero scenes, anchored zooms, and scroll-led tours |
 
 Each skill has a matching copy under `.claude/skills/`. The instructions are platform-neutral and use the Agent Skills folder format. They are intended for AI products that support this skills format or can import it. Products without a skills feature are outside the supported use case; import steps and compatibility vary by product and version.
+
+Use **Logo Design** to create or redesign an identity mark. Use **Graphic Design** to apply an identity to compositions such as posters and social posts. The [worked cricket club redesign](examples/logo-design.md) includes an editable SVG and a transparent PNG sample.
 
 ## Shared quality bar
 

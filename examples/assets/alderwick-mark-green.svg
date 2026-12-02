@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">Alderwick Cricket Club wicket mark</title>
+  <path fill="#123B35" fill-rule="evenodd" d="
+    M 48 6 A 42 42 0 1 1 48 90 A 42 42 0 1 1 48 6 Z
+    M 27 29 H 45 V 36 H 27 Z
+    M 51 29 H 69 V 36 H 51 Z
+    M 27 42 H 35 V 73 H 27 Z
+    M 44 42 H 52 V 73 H 44 Z
+    M 61 42 H 69 V 73 H 61 Z"/>
+</svg>

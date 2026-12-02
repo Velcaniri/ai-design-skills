@@ -2,6 +2,13 @@
 
 Notable project changes are documented here.
 
+## [Unreleased]
+
+### Added
+
+- Logo Design skill for Codex and Claude, with a Figma workflow for editable vector marks, typography, monochrome variants, and transparent exports.
+- A fictional cricket club redesign with sample SVG and PNG assets.
+
 ## [1.1.0] - 2026-11-24
 
 ### Added
