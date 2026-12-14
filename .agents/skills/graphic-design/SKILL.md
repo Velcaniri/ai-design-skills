@@ -43,3 +43,7 @@ Confirm the source artwork, exact copy, approved logo, fonts, colors and placeme
 Build the primary composition with real copy and imagery, then adapt it to the required placements. Recompose when aspect ratio changes: move the focal subject, reset text breaks and keep required copy clear of platform overlays and trim. For a series, map variable fields to the template and preview a representative set including long text, missing images and unusual crops. Inspect draft previews at delivery size before exporting and report which sizes and formats were inspected.
 
 For example, when a portrait flyer becomes a square social post, move the location into the date group, shorten line breaks and crop the photo around its subject. Keep the venue and accessibility details available in the intended placement.
+
+## Apply a review round
+
+Read the artwork alongside all related feedback and replies. Identify the exact page, placement and affected element, then convert general feedback into a specific change to test. A request to make the headline more prominent can mean stronger contrast, more space, or a quieter image. Compare the variants at the intended size. Apply coherent edits together, preview adjacent pages and alternate formats, and record unresolved conflicts or edits the available tool cannot perform.

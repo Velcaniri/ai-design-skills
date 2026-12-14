@@ -28,3 +28,7 @@ Identify whether people primarily need to complete a task or learn about somethi
 Inspect existing brand assets and component patterns first. Define semantic roles such as surface, primary text, muted text, action and status, then map them to existing values or document a gap. Record a type hierarchy and spacing rhythm that someone can apply to a second layout. Treat style presets as options and check contrast, legibility and meaning on the actual surface.
 
 For a refinement, preserve the established design language and content outside the requested area. For a new design, compare one or two directions using the same real content so the hierarchy and tradeoffs are visible.
+
+## Define reusable rules from a visual reference
+
+Identify what the reference does through layout, type scale, spacing rhythm, color roles, imagery and interaction tone. Assign each reference a role so a palette reference does not silently become a layout requirement. Write the rules as choices for real content. Show an exception when content density or accessibility requires it. Confirm the system holds on a second composition with different copy and imagery.

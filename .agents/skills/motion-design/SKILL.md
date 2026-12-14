@@ -52,3 +52,7 @@ Use a few style frames to settle composition and visual language. Then map a bea
 For interface handoff, specify the trigger, initial and final states, changed properties, timing and easing, interruption or reversal behavior, and reduced motion equivalent. Check the result in context, including repeat activation and state changes mid-transition. Essential feedback must still appear when motion is reduced.
 
 For video, review a short preview or contact sheet before the final export. Check the cut at delivery frame rate and aspect ratio. Review reading time, abrupt changes, audiovisual sync, framing after a crop and whether captions or text convey the message with sound off. Use a static or low-motion alternative where appropriate and assess flashing separately from motion preference.
+
+## Choose a production path
+
+For interface motion, name the state change and preserve input during transitions. For a video or explainer, write the message, establish the first readable frame, then block time around spoken lines, actions and reading holds. For a loop, compare the first and last frames in sequence and check that a second viewing starts cleanly. Use the [production playbook](references/production-playbook.md) for timelines, prototype translation and a worked example.

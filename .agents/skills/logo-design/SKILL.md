@@ -43,3 +43,7 @@ Use the chosen geometry to proof one or two real applications such as a site hea
 For review requests, give each finding as **What I see / Why it matters / Suggested change**. Prioritize changes that affect recognition, readability, and reproduction. Use `graphic-design` for layouts that apply an existing identity.
 
 See the [worked cricket club redesign](../../../examples/logo-design.md) for a Figma build and export example.
+
+## Review identity feedback across placements
+
+Translate each brand comment into a visible criterion such as recognition at avatar size, wider letter spacing, or clearer reversal on a dark label. Compare alternatives with the same scale and background. Apply changes to the editable master before deriving the production variants, then check that the exports still share the intended silhouette and spacing. Keep a record of the placements and minimum sizes actually reviewed.

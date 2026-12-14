@@ -448,3 +448,7 @@ checklist preserves those topics while turning them into a reusable
 audit process. Additional workflow, prioritization, and validation
 guidance is included to make the skill practical across different
 products and interfaces.
+
+## Turn findings into reviewable fixes
+
+Combine duplicate reports by the affected product state and keep distinct failure cases visible. Review comments in context before resolving conflicts. Provide a small before-and-after specification for each high-priority change with the triggering input, expected display and evidence still needed. For a variant price mismatch, distinguish the selected option label, displayed total and cart outcome so someone can reproduce and inspect the actual discrepancy.

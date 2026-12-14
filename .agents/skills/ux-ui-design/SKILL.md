@@ -44,3 +44,7 @@ Map the entry, user decision, system response and recovery for each critical pat
 For handoff, name the source of truth and annotate what happens on activation, where focus goes, how validation and status are communicated, and how layout changes at narrow widths or larger text sizes. Specify assets and unresolved decisions. A prototype can demonstrate sequence and intent. Confirm keyboard order, programmatic names, announcements and timing on an implementation when those behaviors matter.
 
 Example: for a ticket selection error, show the inline message near the failing field, preserve valid entries, and specify where focus moves after submit. Mark the focus behavior as pending when only a mockup is available.
+
+## Review components in context
+
+Create a compact state matrix with component, variant, trigger, visual change, accessible state and recovery. Compare layer names, resizing behavior and exposed properties across variants before changing shared components. Preserve the layer and property contract during routine refinements so content overrides survive. Prototype at least the relevant happy path and recovery path. Where motion communicates a change, specify the same meaning for reduced motion. Read the entire feedback thread before editing and resolve contradictions against the intended user task.

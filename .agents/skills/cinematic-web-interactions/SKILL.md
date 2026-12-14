@@ -39,3 +39,7 @@ Storyboard the entrance, travel, inspection and return as distinct beats. For ea
 Keep a hotspot attached to an asset-relative point, accounting for actual crop and scaling. Make repeated activation or interrupted loading land in a predictable state. If scene media is slow or fails, present the static room content and keep the return action available. When leaving a tour, restore focus to the launch control or a meaningful heading if it is unavailable.
 
 Compare a lightweight prototype on narrow and wide layouts before adding more scenes. Check direct entry, rapid input, resize during a transition, keyboard navigation, reduced motion and loss of the enhanced renderer. Record observed behavior and any checks that still require devices.
+
+## Layer motion without blocking the page
+
+Keep readable text and controls in the document while optional depth, masks or a canvas render around them. Choose the lightest technique that achieves the intended shot and schedule heavy media around actual need. Separate layout transforms from animated transforms when they would otherwise overwrite each other. Derive position, title visibility and progress from the same scroll state so backward scrolling, direct entry and resize produce the same scene. Start with the static route and confirm each room remains reachable if enhanced rendering fails.
