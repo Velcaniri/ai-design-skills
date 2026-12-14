@@ -25,3 +25,11 @@ A visual pattern should earn its complexity. Review mobile loading and performan
 For critique, report **Finding / Evidence / Visitor impact / Change / Priority** and mark unverified behavior. For a redesign brief, include page structure, responsive behavior, key states, accessibility, and content needs. Distinguish confirmed usability issues from aesthetic preferences.
 
 Use `cinematic-web-interactions` for immersive scene transitions and `motion-design` when motion is central.
+
+## Build from the existing design system
+
+Choose the lead section based on what visitors need to decide. A repair site should make services, hours and booking easy to find. A portfolio may lead with a strong project image. Give each section a clear content job. Reuse existing tokens and components, and choose imagery and motion for the site's subject and audience. Keep factual claims grounded in supplied content.
+
+When moving between design and code, inspect structure, assets and component states, then map them to existing components and semantic tokens. Use screenshots to compare rendering. Build content with semantic HTML in code and editable layers in design files. Keep image crops and focal points intentional at each width and use layout rules that accommodate long copy and text zoom.
+
+Review rendered narrow and wide pages with actual content. Walk the primary action by keyboard and check visible focus, content order, overflow, asset loading and error states. If a screen is decorative or optional, confirm the key visitor task still works when its media fails.

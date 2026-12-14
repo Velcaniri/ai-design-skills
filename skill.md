@@ -386,6 +386,14 @@ sticky-control overlap. - Keyboard access, focus visibility, and
 screen-reader labeling. - Whether the total price is correct and updates
 when inputs change.
 
+## Use design system evidence and product variations
+
+Identify the artifact, viewport, variant and state for each finding. Compare the affected component with existing tokens and patterns when those are available. Describe measured contrast or exact dimensions only when you can inspect the underlying values. Record visual observations and implementation checks separately.
+
+Trace a purchase decision across variant selection, quantity change, unavailable combinations, loading, cart success and recovery. Use real combinations, long names and different image crops when available. Preserve valid selections on recoverable errors and show the selected unit, quantity and current total near the purchase action. Note whether the evidence comes from one screenshot, a prototype or an observed live interaction.
+
+Tie each fix to a specific review case. For example, if selecting a different size changes price, check that the variant, total, and purchase button agree on narrow screens and after keyboard selection. Give design handoff enough detail to reproduce the corrected state, including the shared component and its relevant states when known.
+
 ## Response format
 
 Unless the user requests another format, structure an audit like this:

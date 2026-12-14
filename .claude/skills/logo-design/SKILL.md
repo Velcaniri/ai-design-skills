@@ -13,6 +13,12 @@ Build an identity that is recognizable in one color, readable at its intended si
 2. Draft distinct silhouettes in one color. Choose the idea that best conveys the identity at a glance. Use one dominant motif and remove details that disappear at the smallest placement. For a redesign, explain what the new mark retains and what changes.
 3. Choose the needed configurations from a primary lockup, a wordmark, and a standalone mark. A lockup fixes the relationship between symbol and type. Use a compact or simplified mark if the full lockup fails in square or small placements.
 
+## Explore concepts and apply the identity
+
+Write a one-sentence positioning statement before sketching. Explore distinct routes when the brief allows: a letterform with a meaningful cutout, a shape derived from the product's action, or a single metaphor tied to the audience. Compare them as plain silhouettes at the same size and explain which cue gives each one its meaning. Check whether the mark could be confused with directly relevant identities when references are available, and record the scope of that review.
+
+Use the chosen geometry to proof one or two real applications such as a site header or label. Compare the full and compact lockups on those surfaces, record the switch point you actually checked, and keep presentation mockups separate from delivery artwork. Use only approved brand facts and assets when extending an existing system.
+
 ## Build in Figma
 
 - Construct with primitives and edited vector paths. Name the layers by role. Keep the source curves, editable Boolean operands, and live type in the master. Use real cutouts for negative space that should show the underlying surface.

@@ -36,3 +36,11 @@ For each finding give **Location**, **Evidence**, **User impact**, **Recommendat
 Use `design-foundations` for visual fundamentals and `web-design` for responsive web behavior.
 
 Additional useful lenses include Law of Pragnanz and Occam's Razor (prefer the simplest interpretation or solution that still serves the task), Von Restorff (a distinct item can stand out, so reserve distinctiveness), and the Goal-Gradient and Zeigarnik effects (progress can support a real unfinished task without creating pressure). Parkinson's Law is a prompt to remove needless waiting and steps, not to impose arbitrary deadlines. Kano's model can distinguish expected basics, performance factors, and possible delights; validate which is which with users. The Fogg model frames behavior as motivation, ability, and a prompt; use it to lower task barriers, not to manipulate people.
+
+## Build and hand off a flow
+
+Map the entry, user decision, system response and recovery for each critical path before drawing screens. Use realistic names, values and long labels. Inventory existing components and semantic tokens first. Make repeated elements instances of their shared component and show the states needed for this flow, including error and recovery. Keep text, layout and controls editable when the deliverable is a design file.
+
+For handoff, name the source of truth and annotate what happens on activation, where focus goes, how validation and status are communicated, and how layout changes at narrow widths or larger text sizes. Specify assets and unresolved decisions. A prototype can demonstrate sequence and intent. Confirm keyboard order, programmatic names, announcements and timing on an implementation when those behaviors matter.
+
+Example: for a ticket selection error, show the inline message near the failing field, preserve valid entries, and specify where focus moves after submit. Mark the focus behavior as pending when only a mockup is available.

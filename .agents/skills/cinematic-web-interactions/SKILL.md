@@ -31,3 +31,11 @@ Use a cinematic entrance or scroll-led scene when spatial continuity supports th
 Describe asset layers, stacking order, hotspot behavior, transition timeline, scroll mapping, title timing, persistent controls, fallback, and accessibility. For an audit, separate visible facts from implementation/device checks.
 
 Use `web-design` for the full page and `motion-design` for other motion treatments.
+
+## Plan the enhanced and static routes together
+
+Storyboard the entrance, travel, inspection and return as distinct beats. For each beat, record the focal element, trigger, end state, which text must stay still and how the same information appears in the static route. Resolve the main entry and exit using ordinary page controls before layering in effects.
+
+Keep a hotspot attached to an asset-relative point, accounting for actual crop and scaling. Make repeated activation or interrupted loading land in a predictable state. If scene media is slow or fails, present the static room content and keep the return action available. When leaving a tour, restore focus to the launch control or a meaningful heading if it is unavailable.
+
+Compare a lightweight prototype on narrow and wide layouts before adding more scenes. Check direct entry, rapid input, resize during a transition, keyboard navigation, reduced motion and loss of the enhanced renderer. Record observed behavior and any checks that still require devices.

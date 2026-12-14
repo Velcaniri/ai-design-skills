@@ -35,3 +35,11 @@ Color should fit the brand and context. Associations are not universal; color mu
 For critique, summarize the strongest choice, then give findings as **What I see / Why it matters / Suggested change**. Rank changes by their effect on communication and legibility. Identify subjective preferences and missing brief details. Do not add decoration just to fill space.
 
 Use `design-foundations` for shared visual principles.
+
+## Brand assets and production
+
+Confirm the source artwork, exact copy, approved logo, fonts, colors and placement before editing. Compare exact values only when the editable source or brand specification exposes them. When using a screenshot, describe visual differences as observations. Preserve the editable master and keep copy, artwork and reusable elements independently editable.
+
+Build the primary composition with real copy and imagery, then adapt it to the required placements. Recompose when aspect ratio changes: move the focal subject, reset text breaks and keep required copy clear of platform overlays and trim. For a series, map variable fields to the template and preview a representative set including long text, missing images and unusual crops. Inspect draft previews at delivery size before exporting and report which sizes and formats were inspected.
+
+For example, when a portrait flyer becomes a square social post, move the location into the date group, shorten line breaks and crop the photo around its subject. Keep the venue and accessibility details available in the intended placement.

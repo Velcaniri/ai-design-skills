@@ -44,3 +44,11 @@ Treat these as starting points, not presets. Tune to the project and combine spa
 For scroll-linked motion, explain the relation between scroll and progress, preserve an exit, and keep content reachable. Avoid forced movement, surprise zooms, or effects that compete with the task.
 
 For a concept, give a motion sequence, style rationale, timing ranges to test, and accessibility/performance notes. In critique, cite visible behavior, its effect, and a practical adjustment.
+
+## Plan beats and review the cut
+
+Use a few style frames to settle composition and visual language. Then map a beat sheet with time or cue, framing, subject, action, text, audio and transition. Identify the focal element of each beat and where viewers need a hold. Carry a shape, direction or position across cuts when continuity helps; choose easing and overlap based on the movement's function.
+
+For interface handoff, specify the trigger, initial and final states, changed properties, timing and easing, interruption or reversal behavior, and reduced motion equivalent. Check the result in context, including repeat activation and state changes mid-transition. Essential feedback must still appear when motion is reduced.
+
+For video, review a short preview or contact sheet before the final export. Check the cut at delivery frame rate and aspect ratio. Review reading time, abrupt changes, audiovisual sync, framing after a crop and whether captions or text convey the message with sound off. Use a static or low-motion alternative where appropriate and assess flashing separately from motion preference.

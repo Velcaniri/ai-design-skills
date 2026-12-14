@@ -20,3 +20,11 @@ Treat design principles as lenses, not a required checklist. Start with audience
 Review at the target size and in context. Check copy length, image crops, backgrounds, screen sizes, and accessibility. Give evidence-based findings: identify an element, explain its effect on comprehension or attention, and recommend an adjustment. Distinguish usability problems from taste preferences. Do not force every principle onto every design.
 
 Use `graphic-design` for visual assets, `ux-ui-design` for interactions, `web-design` for websites, and `motion-design` for animation.
+
+## Turn a brief into a visual system
+
+Identify whether people primarily need to complete a task or learn about something. For task surfaces, prioritize scan order, familiar controls and stable placement. For editorial or promotional surfaces, choose a clear point of view and give the most important image or message space. Translate references into concrete choices about type, color roles, texture, density and rhythm that fit the project's content.
+
+Inspect existing brand assets and component patterns first. Define semantic roles such as surface, primary text, muted text, action and status, then map them to existing values or document a gap. Record a type hierarchy and spacing rhythm that someone can apply to a second layout. Treat style presets as options and check contrast, legibility and meaning on the actual surface.
+
+For a refinement, preserve the established design language and content outside the requested area. For a new design, compare one or two directions using the same real content so the hierarchy and tradeoffs are visible.
